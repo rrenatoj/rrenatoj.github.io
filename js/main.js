@@ -7,9 +7,9 @@ function notify(message) {
   toastTimer = setTimeout(() => toast.classList.remove("show"), 2400);
 }
 
-const emailButton = document.querySelector("[data-copy-email]");
-if (emailButton) {
-  emailButton.addEventListener("click", async () => {
+const copyButton = document.querySelector("[data-copy-email]");
+if (copyButton) {
+  copyButton.addEventListener("click", async () => {
     const email = "renato.j.olveira@gmail.com";
     try {
       await navigator.clipboard.writeText(email);
@@ -20,56 +20,49 @@ if (emailButton) {
   });
 }
 
-const navLinks = Array.from(document.querySelectorAll(".main-nav a"));
-const linkedSections = navLinks
-  .map((link) => document.querySelector(link.getAttribute("href")))
-  .filter(Boolean);
-
-function setActiveLink(id) {
-  const nav = document.querySelector(".main-nav");
-  const reduceMotion = window.matchMedia(
-    "(prefers-reduced-motion: reduce)",
-  ).matches;
-  navLinks.forEach((link) => {
-    const isActive = link.getAttribute("href") === "#" + id;
-    link.classList.toggle("active", isActive);
-    if (isActive) {
-      link.setAttribute("aria-current", "location");
-      if (nav && nav.scrollWidth > nav.clientWidth) {
-        const navRect = nav.getBoundingClientRect();
-        const linkRect = link.getBoundingClientRect();
-        const target =
-          nav.scrollLeft +
-          (linkRect.left - navRect.left) -
-          (navRect.width - linkRect.width) / 2;
-        nav.scrollTo({
-          left: target,
-          behavior: reduceMotion ? "auto" : "smooth",
-        });
-      }
-    } else {
-      link.removeAttribute("aria-current");
-    }
-  });
-}
-
-if ("IntersectionObserver" in window) {
-  const observer = new IntersectionObserver(
-    (entries) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) setActiveLink(entry.target.id);
-      });
-    },
-    { rootMargin: "-40% 0px -52% 0px" },
-  );
-  linkedSections.forEach((section) => observer.observe(section));
-}
-
-navLinks.forEach((link) => {
-  link.addEventListener("click", () => {
-    setActiveLink(link.getAttribute("href").slice(1));
-  });
-});
-
 const year = document.getElementById("year");
 if (year) year.textContent = new Date().getFullYear();
+
+// Muro de palavras do topo: letras sobem na entrada e o peso das palavras muda
+const words = Array.from(document.querySelectorAll(".wall .w"));
+const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+if (!reduceMotion) {
+  let index = 0;
+  words.forEach((word) => {
+    const text = word.textContent;
+    word.textContent = "";
+    for (const char of text) {
+      const span = document.createElement("span");
+      span.className = "ch";
+      span.textContent = char;
+      span.style.setProperty("--i", index++);
+      word.appendChild(span);
+    }
+  });
+
+  const shift = (word) => {
+    const w = Number(word.style.getPropertyValue("--w"));
+    const s = Number(word.style.getPropertyValue("--s"));
+    word.style.setProperty("--w2", w >= 600 ? 200 : 800);
+    word.style.setProperty("--s2", s >= 90 ? 75 : 100);
+    word.classList.toggle("is-shifted");
+  };
+
+  words.forEach((word) => {
+    word.addEventListener("pointerenter", () => shift(word));
+  });
+
+  let timer;
+  const start = () => {
+    timer = setInterval(() => {
+      const word = words[Math.floor(Math.random() * words.length)];
+      shift(word);
+    }, 1400);
+  };
+  setTimeout(start, 1800);
+  document.addEventListener("visibilitychange", () => {
+    clearInterval(timer);
+    if (!document.hidden) start();
+  });
+}
