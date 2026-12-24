@@ -1,441 +1,351 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="pt-BR">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#f8f8f8" />
-    <meta
-      name="description"
-      content="Renato Oliveira de Jesus, desenvolvedor formado em Análise e Desenvolvimento de Sistemas, com experiência em desenvolvimento web, redes e monitoramento. Serra, ES."
-    />
-    <meta property="og:type" content="website" />
-    <meta property="og:locale" content="pt_BR" />
-    <meta property="og:title" content="Renato Oliveira de Jesus, desenvolvedor" />
-    <meta
-      property="og:description"
-      content="Projetos, trajetória e formação de Renato Oliveira de Jesus."
-    />
-    <title>Renato Oliveira de Jesus, desenvolvedor</title>
-    <link
-      rel="icon"
-      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23222'/%3E%3Ctext x='32' y='42' font-family='Arial, sans-serif' font-weight='700' font-size='26' text-anchor='middle' fill='%23f8f8f8'%3ERO%3C/text%3E%3C/svg%3E"
-    />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,200..800&family=Atkinson+Hyperlegible+Next:wght@400;500;700&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="css/style.css" />
-  </head>
-  <body>
-    <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Renato, desenvolvedor</title>
+<meta name="description" content="Renato, desenvolvedor em Serra, ES. Python, Django e SQL, com experiência em redes e monitoramento.">
+<meta name="theme-color" content="#141a1f">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:url" content="https://rrenatoj.github.io/">
+<meta property="og:title" content="Renato, desenvolvedor">
+<meta property="og:description" content="Projetos, trajetória e formação de Renato, desenvolvedor em Serra, ES.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23141a1f'/%3E%3Ctext x='32' y='47' font-family='Arial Narrow,Arial,sans-serif' font-weight='900' font-size='44' text-anchor='middle' fill='%23fafafa'%3ER%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Extra+Condensed:wght@800;900&family=Sofia+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* Paleta Grafite: para mudar as cores do site, altere só esta lista */
+:root{--base:#141a1f;--texto:#fafafa;--suave:#a3abb1;--linha:#343d45;--painel:#1f272e;--painelt:#fafafa;--aro:#6d777f;--foco:#9fc0dc;--noite:#0b0f12;--fundo2:#0b0f12;--texto2:#fafafa;--nome:#fafafa;--nomet:#141a1f;--tinta:#141a1f;--b1:#e3e6e8;--b2:#9fb8cc;--b3:#fafafa;--x1:#9fb8cc;--x2:#c9d3da;--x3:#fafafa;--x4:#9fb8cc;--v0:#9fb8cc;--v1:#fafafa;--v2:#aab3ba;--v3:#6d8396;--v4:#d5dbe0;--v5:#9fb8cc;--v6:#aab3ba;--v7:#fafafa;--v8:#6d8396;--v9:#d5dbe0;--v10:#aab3ba;--v11:#9fb8cc;color-scheme:dark;--big:"Sofia Sans Extra Condensed","Arial Narrow",Impact,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--base);color:var(--texto);font:18px/1.5 "Sofia Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ol,ul,dl,dd{margin:0;padding:0}ol,ul{list-style:none}
+h1,h2,h3{font-family:var(--big);font-weight:900;line-height:.86;text-wrap:balance}
+a{color:inherit;text-underline-offset:4px}
+.w{width:min(1480px,100% - 40px);margin-inline:auto}
+section{padding-block:clamp(64px,9vw,130px)}
+.cor{background:var(--c);color:var(--tinta)}
+.fit>svg{display:block;width:100%;height:auto;overflow:visible;fill:currentColor;font-family:var(--big);font-weight:900}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.btn{display:inline-flex;align-items:center;min-height:52px;padding:0 22px;border:2px solid currentColor;border-radius:6px;background:none;color:inherit;font:700 18px "Sofia Sans",sans-serif;text-decoration:none;cursor:pointer}
+.btn.full:focus-visible{outline-color:var(--nome)}.btn.full{background:var(--nome);border-color:var(--nome);color:var(--nomet)}
+.cor .btn.full{background:var(--tinta);border-color:var(--tinta);color:var(--b)}
+.btn:hover{text-decoration:underline}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.cor :focus-visible{outline-color:var(--tinta)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
 
-    <header class="topbar">
-      <div class="wrap topbar-inner">
-        <a class="mark" href="#top">Renato Oliveira</a>
-        <nav class="topnav" aria-label="Seções">
-          <a href="#projetos">Projetos</a>
-          <a href="#trajetoria">Trajetória</a>
-          <a href="#formacao">Formação</a>
-          <a href="#perfil">Perfil</a>
-          <a href="#contato">Contato</a>
-        </nav>
-        <a
-          class="btn btn-dark topbar-cta"
-          href="https://wa.me/5527992323455"
-          target="_blank"
-          rel="noopener noreferrer"
-          >WhatsApp</a
-        >
+<style>
+.topo{position:sticky;top:0;z-index:5;background:var(--base)}
+.topo .w{display:flex;align-items:center;gap:26px;min-height:60px}
+.topo span{margin-right:auto;font-weight:600;color:var(--suave)}
+.topo a{padding:10px 0;font-weight:600;text-decoration:none}
+.topo a:hover{text-decoration:underline}
+@media(max-width:760px){.topo .some{display:none}.topo .w{gap:18px}}
+.hero{padding:clamp(14px,2vw,28px) 0 clamp(48px,6vw,80px)}
+.abre{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:20px 48px;margin-bottom:clamp(24px,3vw,40px)}
+.acts{display:flex;flex-wrap:wrap;gap:12px}
+#nome{position:relative;z-index:1;color:var(--nome)}
+#nome text{transition:fill .25s}
+#cabos{display:block;width:100%;height:clamp(96px,11vw,150px)}
+#cabos path{fill:none}
+#cabos .luz{stroke:var(--tinta);stroke-width:3;stroke-dasharray:12 700;animation:luz 1.4s linear infinite}
+@keyframes luz{from{stroke-dashoffset:12}to{stroke-dashoffset:-300}}
+.rack{position:relative;background:var(--painel);color:var(--painelt);border-radius:8px;padding:18px clamp(14px,3vw,44px) 20px}
+.portas{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:8px}
+.porta{display:flex;flex-direction:column;align-items:center;gap:8px;padding:0;border:0;background:none;color:inherit;font:600 15px/1.1 "Sofia Sans",sans-serif;cursor:pointer}
+.porta i{position:relative;width:100%;max-width:64px;height:46px;border-radius:5px;background:var(--noite);box-shadow:inset 0 0 0 2px var(--aro)}
+.porta i::before{content:"";position:absolute;inset:0 24% 10px;border-radius:0 0 4px 4px;background:var(--c)}
+.porta i::after{content:"";position:absolute;bottom:3px;right:5px;width:7px;height:4px;border-radius:1px;background:var(--aro)}
+.porta:hover i{box-shadow:inset 0 0 0 3px var(--painelt)}
+.porta[aria-pressed=true]{color:var(--foco)}
+.porta[aria-pressed=true] i{box-shadow:inset 0 0 0 3px var(--foco)}
+.porta[aria-pressed=true] i::after{background:var(--foco)}
+.diz{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 20px;margin-top:22px;min-height:52px}
+.diz b{font:900 clamp(48px,5vw,68px)/.8 var(--big);text-transform:uppercase}
+@media(max-width:860px){.portas{grid-template-columns:repeat(4,minmax(0,1fr));gap:16px 6px}.diz{min-height:104px;align-content:start}}
+</style>
+
+<header class="topo"><div class="w">
+  <span>Serra, ES</span>
+  <a href="#projetos">Projetos</a><a class="some" href="#trajetoria">Trajetória</a><a class="some" href="#formacao">Formação</a><a class="some" href="#perfil">Perfil</a><a href="#contato">Contato</a>
+</div></header>
+
+<main>
+<section class="hero" id="inicio">
+  <div class="w">
+    <div class="abre">
+      <div class="acts">
+        <a class="btn full" href="https://wa.me/5527992323455" target="_blank" rel="noopener">Chamar no WhatsApp</a>
+        <a class="btn" href="https://rrenatoj.github.io/renato_cv_atualizado.pdf" target="_blank" rel="noopener">Abrir currículo</a>
       </div>
-    </header>
+    </div>
+    <h1 class="fit" id="nome"><span class="sr">Renato</span></h1>
+  </div>
+  <svg id="cabos" aria-hidden="true"></svg>
+  <div class="w"><div class="rack">
+    <div class="portas" id="portas" role="group" aria-label="Escolha uma tecnologia para ver onde usei"></div>
+    <p class="diz" aria-live="polite"><b id="tec">Python</b><span id="onde">Usado nos dois projetos, mais 100 h de curso.</span></p>
+  </div></div>
+</section>
 
-    <main id="conteudo">
-      <section class="hero" id="top" aria-labelledby="hero-title">
-        <div class="wrap">
-          <div class="wall" aria-label="Tecnologias com que trabalho: Python, Django, SQL, redes, JavaScript, IA, APIs, TypeScript, HTML, CSS, FastAPI, PostgreSQL, DB2 e NGINX">
-            <p class="wall-row" aria-hidden="true">
-              <span class="w c-blue" style="--w:800;--s:100">Python</span>
-              <span class="w sym c-orange" style="--w:500;--s:100">{}</span>
-              <span class="w c-green" style="--w:300;--s:90">Django</span>
-              <span class="w sym c-ink" style="--w:600;--s:100">&lt;/&gt;</span>
-              <span class="w c-red" style="--w:700;--s:80">SQL</span>
-            </p>
-            <p class="wall-row" aria-hidden="true">
-              <span class="w c-ink" style="--w:200;--s:100">Redes</span>
-              <span class="w sym c-yellow" style="--w:700;--s:100">→</span>
-              <span class="w c-orange" style="--w:800;--s:75">JavaScript</span>
-              <span class="w sym c-blue" style="--w:400;--s:100">#</span>
-              <span class="w c-red" style="--w:300;--s:100">IA</span>
-            </p>
-            <p class="wall-row" aria-hidden="true">
-              <span class="w c-green" style="--w:700;--s:100">API</span>
-              <span class="w sym c-red" style="--w:300;--s:100">&amp;&amp;</span>
-              <span class="w c-blue" style="--w:250;--s:85">TypeScript</span>
-              <span class="w sym c-ink" style="--w:800;--s:100">;</span>
-              <span class="w c-yellow" style="--w:800;--s:100">HTML</span>
-            </p>
-            <p class="wall-row" aria-hidden="true">
-              <span class="w c-red" style="--w:800;--s:100">CSS</span>
-              <span class="w sym c-green" style="--w:600;--s:100">=&gt;</span>
-              <span class="w c-ink" style="--w:800;--s:90">FastAPI</span>
-              <span class="w sym c-orange" style="--w:300;--s:100">::</span>
-              <span class="w c-blue" style="--w:700;--s:100">DB2</span>
-            </p>
-            <p class="wall-row" aria-hidden="true">
-              <span class="w c-yellow" style="--w:400;--s:100">PostgreSQL</span>
-              <span class="w sym c-blue" style="--w:700;--s:100">$</span>
-              <span class="w c-green" style="--w:800;--s:100">NGINX</span>
-              <span class="w sym c-red" style="--w:500;--s:100">//</span>
-            </p>
-          </div>
+<style>
+.correr{position:relative;overflow:hidden;background:var(--fundo2);color:var(--texto2);padding-block:clamp(28px,3.4vw,52px)}
+.faixa{display:flex;width:max-content;font:900 clamp(92px,16vw,250px)/.95 var(--big);white-space:nowrap;animation:anda 60s linear infinite}
+.faixa+.faixa{margin-top:10px;color:var(--x4);animation-direction:reverse}
+.faixa span{padding-right:.28em}
+.parado .faixa{animation-play-state:paused}
+@keyframes anda{to{transform:translateX(-50%)}}
+#pausa{margin-top:20px;min-height:44px;font-size:16px}
+@media (prefers-reduced-motion:reduce){#pausa{display:none}}
+</style>
+<div class="correr" id="correr">
+  <div aria-hidden="true"><div class="faixa"><span>PYTHON</span><span>DJANGO</span><span>SQL</span><span>JAVASCRIPT</span><span>PYTHON</span><span>DJANGO</span><span>SQL</span><span>JAVASCRIPT</span><span>PYTHON</span><span>DJANGO</span><span>SQL</span><span>JAVASCRIPT</span><span>PYTHON</span><span>DJANGO</span><span>SQL</span><span>JAVASCRIPT</span></div><div class="faixa"><span>REDES</span><span>DOCKER</span><span>REDIS</span><span>POSTGRES</span><span>REDES</span><span>DOCKER</span><span>REDIS</span><span>POSTGRES</span><span>REDES</span><span>DOCKER</span><span>REDIS</span><span>POSTGRES</span><span>REDES</span><span>DOCKER</span><span>REDIS</span><span>POSTGRES</span></div></div>
+  <div class="w"><button class="btn" id="pausa" type="button">Pausar faixa</button></div>
+</div>
 
-          <div class="hero-grid">
-            <div>
-              <h1 class="hero-title" id="hero-title">Renato Oliveira de Jesus</h1>
-              <p class="hero-lead">
-                Sou desenvolvedor em Serra, ES, formado em Análise e
-                Desenvolvimento de Sistemas. Trabalho com Python, Django e SQL, e
-                antes do código passei pelas redes e pelo monitoramento da NV7
-                Telecom. Estou disponível para novas vagas.
-              </p>
-            </div>
-            <div class="hero-actions">
-              <a
-                class="btn btn-dark btn-lg"
-                href="https://wa.me/5527992323455"
-                target="_blank"
-                rel="noopener noreferrer"
-                >Chamar no WhatsApp</a
-              >
-              <a class="btn btn-outline btn-lg" href="renato_cv_atualizado.pdf" download
-                >Baixar currículo</a
-              >
-              <a
-                class="btn btn-outline btn-lg"
-                href="https://github.com/rrenatoj"
-                target="_blank"
-                rel="noopener noreferrer"
-                >Ver GitHub</a
-              >
-            </div>
-          </div>
-          <dl class="hero-facts">
-            <div>
-              <dt>Último cargo</dt>
-              <dd>Desenvolvedor Jr. na Fass Advogados, até 11/2026</dd>
-            </div>
-            <div>
-              <dt>Linguagens</dt>
-              <dd>Python, JavaScript, TypeScript e SQL</dd>
-            </div>
-            <div>
-              <dt>Frameworks</dt>
-              <dd>Django, Django Rest Framework e FastAPI</dd>
-            </div>
-            <div>
-              <dt>Inglês</dt>
-              <dd>Nível A2, elementar</dd>
-            </div>
-          </dl>
-        </div>
-      </section>
+<style>
+#projetos{padding-bottom:clamp(28px,4vw,56px)}
+.pj h3{font-size:clamp(50px,9.6vw,152px);text-transform:uppercase}
+.pj h3 button{display:flex;justify-content:space-between;align-items:center;gap:20px;width:100%;padding:clamp(26px,3.4vw,52px) max(20px,calc((100% - 1480px)/2));border:0;background:none;color:inherit;font:inherit;text-transform:inherit;text-align:left;cursor:pointer}
+.pj h3 :focus-visible,.pj h3 button:focus-visible{outline-offset:-8px}
+.pj h3 i{flex:none;position:relative;width:.46em;height:.46em;transition:transform .3s}
+.pj h3 button:hover i{transform:scale(1.18)}
+.pj h3 i::before,.pj h3 i::after{content:"";position:absolute;inset:41% 0;background:currentColor;transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+.pj h3 i::after{transform:rotate(90deg)}
+.pj.on h3 i::after{transform:none}
+.dentro{display:grid;grid-template-rows:0fr;transition:grid-template-rows .55s cubic-bezier(.2,.8,.2,1)}
+.dentro>div{overflow:hidden;visibility:hidden;transition:visibility .55s}
+.dentro .w{padding-bottom:clamp(48px,6vw,88px)}
+.pj.on .dentro{grid-template-rows:1fr}
+.pj.on .dentro>div{visibility:visible}
+.pj h3 button{text-wrap:balance}
+.nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-block:5px solid var(--tinta)}
+.nums div{padding:clamp(18px,2vw,30px) 16px clamp(18px,2vw,30px) clamp(14px,1.8vw,28px);border-left:5px solid var(--tinta)}
+.nums div:first-child{border:0;padding-left:0}
+.nums b{display:block;font:900 clamp(110px,16.4vw,262px)/.76 var(--big);letter-spacing:-.02em;white-space:nowrap}
+.nums i{all:unset}
+.nums small{font-size:.42em;letter-spacing:0;margin-left:.06em}
+.nums p{margin-top:18px;font-size:clamp(18px,1.5vw,22px);font-weight:700;line-height:1.25;max-width:12em}
+.res{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:22px 60px;align-items:end;padding-top:clamp(28px,3vw,48px)}
+.res .lead{font-size:clamp(23px,2.6vw,38px);line-height:1.22;font-weight:700;text-wrap:pretty}
+.res .eq{margin-top:10px;font-size:16px;line-height:1.45}
+.res .btn{justify-self:start}
+@media(max-width:860px){.nums{grid-template-columns:1fr 1fr}.nums div:nth-child(odd){border-left:0;padding-left:0}.nums div:nth-child(n+3){border-top:5px solid var(--tinta)}.res{grid-template-columns:1fr}}
+</style>
+<section id="projetos"><div class="w"><h2 class="fit" data-fit="PROJETOS"><span class="sr">Projetos</span></h2></div></section>
 
-      <section class="block block-projects" id="projetos" aria-labelledby="proj-title">
-        <div class="wrap">
-          <h2 class="section-title" id="proj-title">Projetos</h2>
+<article class="pj cor" style="--c:var(--b1);--b:var(--b1)">
+  <h3><button type="button" aria-expanded="false">Ordens de serviço ao vivo<i></i></button></h3>
+  <div class="dentro"><div><div class="w">
+  <div class="nums">
+    <div><b><i data-n="4">4</i></b><p>consultas feitas ao IXC em cada rodada</p></div>
+    <div><b><i data-n="30">30</i><small>s</small></b><p>de espera até buscar tudo de novo</p></div>
+    <div><b><i data-n="60">60</i><small>s</small></b><p>é o tempo que o Redis guarda cada dado</p></div>
+    <div><b><i data-n="10">10</i><small>s</small></b><p>para o painel se atualizar sozinho</p></div>
+  </div>
+  <div class="res"><div><p class="lead">Mostra o que cada técnico tem em aberto, em execução e finalizado no dia.</p><p class="eq">Lê os dados do IXC, o sistema de gestão do provedor.</p></div><a class="btn full" href="https://github.com/rrenatoj/ixc_api_project" target="_blank" rel="noopener">Ver o código no GitHub</a></div>
+</div></div></div></article>
 
-          <div class="projects">
-            <article class="project">
-              <a
-                class="cover cover-yellow"
-                href="https://github.com/rrenatoj/rag_app"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <span class="cover-name">agent_lix</span>
-                <span class="cover-lang">Python</span>
-              </a>
-              <h3 class="project-title">IA aplicada com back-end em Python</h3>
-              <p class="project-text">
-                Estruturação de bancos de dados e pensamento computacional
-                aplicados a um agente de IA.
-              </p>
-              <a
-                class="project-link"
-                href="https://github.com/rrenatoj/rag_app"
-                target="_blank"
-                rel="noopener noreferrer"
-                >Código em rrenatoj/rag_app</a
-              >
-            </article>
+<article class="pj cor" style="--c:var(--b2);--b:var(--b2)">
+  <h3><button type="button" aria-expanded="false">Pergunte aos documentos<i></i></button></h3>
+  <div class="dentro"><div><div class="w">
+  <div class="nums">
+    <div><b><i data-n="5">5</i></b><p>trechos lidos para montar cada resposta</p></div>
+    <div><b><i data-n="800">800</i></b><p>caracteres no máximo em cada trecho</p></div>
+    <div><b><i data-n="100">100</i></b><p>caracteres repetidos entre trechos, para não cortar ideias</p></div>
+    <div><b><i data-n="4">4</i></b><p>pessoas na equipe</p></div>
+  </div>
+  <div class="res"><div><p class="lead">Um chat que procura na documentação da empresa antes de responder.</p><p class="eq">Técnica conhecida como RAG. Feito em equipe com Addriel Teixeira Pereira, Gabriel Moreira da Silva e Ricardo Formigoni Souza.</p></div><a class="btn full" href="https://github.com/rrenatoj/rag_app" target="_blank" rel="noopener">Ver o código no GitHub</a></div>
+</div></div></div></article>
 
-            <article class="project">
-              <a
-                class="cover cover-blue"
-                href="https://github.com/rrenatoj/ixc_api_project"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <span class="cover-name">ixc_api_project</span>
-                <span class="cover-lang">Python</span>
-              </a>
-              <h3 class="project-title">API com banco DB2 e interface web</h3>
-              <p class="project-text">
-                Arquitetura e infraestrutura de software, com back-end em Python
-                e uma interface gráfica para a web.
-              </p>
-              <a
-                class="project-link"
-                href="https://github.com/rrenatoj/ixc_api_project"
-                target="_blank"
-                rel="noopener noreferrer"
-                >Código em rrenatoj/ixc_api_project</a
-              >
-            </article>
-          </div>
-        </div>
-      </section>
+<style>
+#jobs{margin-top:clamp(36px,5vw,72px)}
+.job{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,300px);gap:10px 40px;align-items:end;padding:clamp(22px,2.4vw,34px) clamp(12px,1.4vw,22px);border-top:2px solid var(--linha);position:relative;isolation:isolate}
+.job::before{content:"";position:absolute;z-index:-1;inset:0;background:var(--k);transform:scaleX(0);transform-origin:0 0;transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+.job h3{font-size:clamp(48px,7.6vw,118px);transition:transform .45s cubic-bezier(.2,.8,.2,1),color .2s}
+.job p,.job strong{transition:color .2s}
+.job.on::before{transform:none}
+.job.on h3{transform:translateX(.12em)}
+.job.on h3,.job.on p,.job.on strong{color:var(--tinta)}
+.job p{color:var(--suave);line-height:1.4}
+.job strong{display:block;color:var(--texto);font-size:20px}
+@media(max-width:760px){.job{grid-template-columns:1fr}}
+</style>
+<section id="trajetoria"><div class="w">
+  <h2 class="fit" data-fit="TRAJETÓRIA"><span class="sr">Trajetória</span></h2>
+  <ol id="jobs"></ol>
+</div></section>
 
-      <section class="block block-center" id="trajetoria" aria-labelledby="traj-title">
-        <div class="wrap">
-          <header class="center-head">
-            <h2 class="section-title" id="traj-title">Trajetória</h2>
-            <p class="center-sub">
-              Quatro empregos e um trabalho voluntário desde 2022, do mais
-              recente ao mais antigo.
-            </p>
-          </header>
+<style>
+.cab{display:grid;grid-template-columns:auto minmax(0,30em);justify-content:space-between;align-items:end;gap:18px 48px;margin-bottom:clamp(24px,3vw,44px)}
+.cab h2{font-size:clamp(84px,14.5vw,232px);white-space:nowrap;line-height:.76;padding-top:.04em;font-variant-numeric:tabular-nums}
+.grau{font-size:clamp(20px,1.9vw,27px);line-height:1.3}
+.grau strong{display:block;font-size:1.2em;line-height:1.15;margin-bottom:6px}
+.ln{position:relative;isolation:isolate;border-top:4px solid var(--tinta)}
+.ln:last-child{border-bottom:4px solid var(--tinta)}
+.ln>div{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:clamp(8px,.9vw,14px) clamp(10px,1vw,18px);font:900 clamp(46px,7.6vw,122px)/.86 var(--big);text-transform:uppercase;white-space:nowrap}
+.ln::before{content:"";position:absolute;z-index:-1;inset:0 auto 0 0;width:var(--p);background:var(--tinta);transform:scaleX(var(--v,1));transform-origin:0 0;transition:transform 1s cubic-bezier(.2,.8,.2,1)}
+.ln .esc{position:absolute;inset:0;color:var(--b3);clip-path:inset(0 calc(100% - var(--p)*var(--v,1)) 0 0);transition:clip-path 1s cubic-bezier(.2,.8,.2,1)}
+@media(max-width:860px){.cab{grid-template-columns:1fr}}
+</style>
+<section id="formacao" class="cor" style="--c:var(--b3)"><div class="w">
+  <div class="cab"><h2><span class="sr">Formação: </span><span id="ct">517</span> HORAS</h2><p class="grau"><strong>Formado em Análise e Desenvolvimento de Sistemas</strong>Depois da graduação, sete cursos livres.</p></div>
+  <ul id="cursos"></ul>
+</div></section>
 
-          <ol class="jobs">
-            <li class="job">
-              <h3>Desenvolvedor Jr.</h3>
-              <p class="job-org">Fass Advogados</p>
-              <p class="job-what">Sistemas, sites e soluções web</p>
-              <p class="job-when">06/2026 a 11/2026<span>5 meses</span></p>
-            </li>
-            <li class="job">
-              <h3>Analista de Monitoramento</h3>
-              <p class="job-org">NV7 Telecom</p>
-              <p class="job-what">Avaliação de desempenho técnico e operacional</p>
-              <p class="job-when">03/2026 a 06/2026<span>3 meses</span></p>
-            </li>
-            <li class="job">
-              <h3>Analista de Redes</h3>
-              <p class="job-org">NV7 Telecom</p>
-              <p class="job-what">Segurança em redes e sistemas operacionais</p>
-              <p class="job-when">Desde 02/2025<span>1 ano e 3 meses</span></p>
-            </li>
-            <li class="job">
-              <h3>Auxiliar Administrativo</h3>
-              <p class="job-org">Companhia do Branco</p>
-              <p class="job-what">Gestão administrativo-financeira</p>
-              <p class="job-when">02/2023 a 11/2023<span>8 meses</span></p>
-            </li>
-            <li class="job">
-              <h3>Professor voluntário</h3>
-              <p class="job-org">Juatuba</p>
-              <p class="job-what">Comunicação, liderança e organização</p>
-              <p class="job-when">02/2022 a 10/2022<span>7 meses</span></p>
-            </li>
-          </ol>
-        </div>
-      </section>
+<style>
+#perfil h2{font-size:clamp(50px,8.6vw,136px);line-height:.9}
+.fatos{margin-top:clamp(40px,5vw,72px)}
+.fatos div{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:4px 40px;padding-block:18px;border-top:2px solid var(--linha);align-items:baseline}
+.fatos dt{color:var(--suave)}
+.fatos dd{font-size:clamp(20px,1.9vw,26px);line-height:1.3}
+@media(max-width:600px){.fatos div{grid-template-columns:1fr}}
+</style>
+<section id="perfil"><div class="w">
+  <h2>Entendo o contexto, organizo as etapas e cuido dos detalhes.</h2>
+  <dl class="fatos">
+    <div><dt>Mapeamento DISC, 30/09/2025</dt><dd>Planejador e analítico</dd></div>
+    <div><dt>Inventário do Fórum Econômico Mundial, 19/05/2026</dt><dd>Negociação, organização, criatividade e visão analítica</dd></div>
+    <div><dt>Interesses na carreira</dt><dd>Desenvolvimento web, internet das coisas, computação em nuvem e redes</dd></div>
+    <div><dt>Fora do trabalho</dt><dd>Ciclismo de estrada, vôlei de praia, natação, pesca e jogos de tabuleiro</dd></div>
+    <div><dt>Inglês</dt><dd>A2: leio textos simples e escrevo mensagens curtas</dd></div>
+  </dl>
+</div></section>
 
-      <section class="block" id="formacao" aria-labelledby="form-title">
-        <div class="wrap formacao">
-          <div class="formacao-head">
-            <h2 class="section-title" id="form-title">Formação</h2>
-            <p class="degree">
-              Superior de Tecnologia em Análise e Desenvolvimento de Sistemas,
-              concluído.
-            </p>
-            <p class="degree-note">
-              Depois da graduação, 517 horas em sete cursos livres.
-            </p>
-          </div>
+<style>
+#contato{background:var(--fundo2);color:var(--texto2);padding-block:clamp(20px,3vw,44px) 20px}
+.canal{position:relative;isolation:isolate;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:4px 32px;padding:clamp(16px,1.9vw,30px) clamp(12px,1.6vw,26px);border-bottom:2px solid var(--linha);text-decoration:none}
+.canal::before{content:"";position:absolute;z-index:-1;inset:0;background:var(--k);transform:scaleX(0);transform-origin:0 0;transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+.canal b{font:900 clamp(62px,11vw,172px)/.88 var(--big);text-transform:uppercase;color:var(--k);transition:transform .45s cubic-bezier(.2,.8,.2,1),color .2s}
+.canal span{font-size:clamp(18px,1.9vw,27px);font-weight:700;overflow-wrap:anywhere;transition:color .2s}
+.canal.on::before,.canal:active::before,.canal:focus-visible::before{transform:none}
+.canal.on b,.canal:active b,.canal:focus-visible b{transform:translateX(.1em);color:var(--tinta)}
+.canal.on span,.canal:active span,.canal:focus-visible span{color:var(--tinta)}
+.fim{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;margin-top:20px}
+.fim a{font-weight:700;padding-block:10px}
+</style>
+<section id="contato"><div class="w">
+  <h2 class="sr">Contato</h2>
+  <a class="canal" style="--k:var(--x3)" href="https://wa.me/5527992323455" target="_blank" rel="noopener"><b>WhatsApp</b><span>(27) 99232-3455</span></a>
+  <a class="canal" style="--k:var(--x4)" href="mailto:renato.j.olveira@gmail.com"><b>E-mail</b><span id="mail">renato.j.olveira@gmail.com</span></a>
+  <a class="canal" style="--k:var(--b1)" href="https://rrenatoj.github.io/renato_cv_atualizado.pdf" target="_blank" rel="noopener"><b>Currículo</b><span>Abrir PDF</span></a>
+  <a class="canal" style="--k:var(--x1)" href="https://github.com/rrenatoj" target="_blank" rel="noopener"><b>GitHub</b><span>rrenatoj</span></a>
+  <div class="fim"><button class="btn" type="button" id="copiar">Copiar e-mail</button><a href="#inicio">Voltar ao início</a></div>
+</div></section>
+</main>
 
-          <ul class="courses">
-            <li style="--h: 146">
-              <span class="course-name">JavaScript e TypeScript: front-end e back-end</span>
-              <span class="course-where">Udemy</span>
-              <span class="course-h">146 h</span>
-            </li>
-            <li style="--h: 112">
-              <span class="course-name">Web Frontend: fundamentos de HTML, CSS e JS</span>
-              <span class="course-where">Udemy</span>
-              <span class="course-h">112 h</span>
-            </li>
-            <li style="--h: 100">
-              <span class="course-name">Python Impressionador</span>
-              <span class="course-where">Hashtag</span>
-              <span class="course-h">100 h</span>
-            </li>
-            <li style="--h: 79">
-              <span class="course-name">Django Web Framework e Django Rest Framework</span>
-              <span class="course-where">Udemy</span>
-              <span class="course-h">79 h</span>
-            </li>
-            <li style="--h: 58">
-              <span class="course-name">Business Intelligence, SQL Server, MySQL, Oracle, T-SQL e PL/SQL</span>
-              <span class="course-where">Udemy</span>
-              <span class="course-h">58 h</span>
-            </li>
-            <li style="--h: 12">
-              <span class="course-name">FastAPI, SQLAlchemy, SQLModel, NGINX e PostgreSQL</span>
-              <span class="course-where">Udemy</span>
-              <span class="course-h">12 h</span>
-            </li>
-            <li style="--h: 10">
-              <span class="course-name">Banco de Dados SQL do zero ao avançado</span>
-              <span class="course-where">Udemy</span>
-              <span class="course-h">10 h</span>
-            </li>
-          </ul>
-        </div>
-      </section>
+<script>
+{
+const $=s=>document.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
 
-      <section class="block block-center" id="perfil" aria-labelledby="perfil-title">
-        <div class="wrap">
-          <header class="center-head">
-            <h2 class="section-title" id="perfil-title">Perfil</h2>
-            <p class="center-sub">
-              Gosto de entender o contexto, organizar as etapas e cuidar dos
-              detalhes antes de entregar.
-            </p>
-          </header>
+/* Portas: nome, cor (definida na paleta) e onde foi usado */
+const portas=[
+ ['Python','var(--v0)','Usado nos dois projetos, mais 100 h de curso.'],
+ ['Django','var(--v1)','79 h de curso, com Django Rest Framework.'],
+ ['SQL','var(--v2)','68 h em dois cursos: SQL Server, MySQL, Oracle e modelagem.'],
+ ['JavaScript','var(--v3)','146 h de curso em front-end e back-end, mais 112 h de fundamentos web.'],
+ ['TypeScript','var(--v4)','146 h de curso, junto com JavaScript.'],
+ ['HTML e CSS','var(--v5)','112 h de curso em fundamentos de front-end.'],
+ ['FastAPI','var(--v6)','12 h de curso, com SQLAlchemy e SQLModel.'],
+ ['Postgres','var(--v7)','Guarda os textos do chat que consulta documentos, com PGVector.'],
+ ['Redis','var(--v8)','Segura os dados recentes do painel de ordens de serviço.'],
+ ['Docker','var(--v9)','Listado nos dois projetos, para rodar PostgreSQL e Redis.'],
+ ['NGINX','var(--v10)','Visto no curso de FastAPI e PostgreSQL, de 12 h.'],
+ ['Redes','var(--v11)','1 ano e 3 meses como Analista de Redes na NV7 Telecom.']];
+/* De qual ponto do nome sai cada cabo (dois por letra) */
+const saida=[1,3,0,2,6,4,7,5,10,8,11,9];
+const pes={R:[.2,.8],E:[.25,.7],N:[.17,.83],A:[.14,.86],T:[.44,.56],O:[.38,.62]};
+let sel=0;
+$('#portas').innerHTML=portas.map((p,i)=>`<button class="porta" type="button" style="--c:${p[1]}" aria-pressed="${!i}"><i></i>${p[0]}</button>`).join('');
+const bts=$$('.porta'),cab=$('#cabos');
 
-          <div class="traits">
-            <article class="trait trait-dark">
-              <h3 class="trait-title">Perfil comportamental</h3>
-              <p class="trait-source">Mapeamento DISC feito em 30/09/2025</p>
-              <dl class="disc">
-                <div>
-                  <dt>Planejador</dt>
-                  <dd>
-                    Atua de forma estruturada e organizada, com ritmo estável e
-                    disciplina.
-                  </dd>
-                </div>
-                <div>
-                  <dt>Analítico</dt>
-                  <dd>
-                    Busca qualidade e precisão, com curiosidade e atenção aos
-                    detalhes.
-                  </dd>
-                </div>
-              </dl>
-            </article>
-            <article class="trait trait-yellow">
-              <h3 class="trait-title">Competências</h3>
-              <p class="trait-source">
-                Inventário do Fórum Econômico Mundial feito em 19/05/2026
-              </p>
-              <dl class="skills">
-                <div><dt>Negociação</dt><dd>Integra pontos de vista e chega a soluções que atendem os dois lados.</dd></div>
-                <div><dt>Organização</dt><dd>Gerencia recursos, tempo, ações e resultados.</dd></div>
-                <div><dt>Criatividade</dt><dd>Combina elementos diferentes para resolver problemas.</dd></div>
-                <div><dt>Visão analítica</dt><dd>Compara argumentos antes de tomar posição.</dd></div>
-              </dl>
-            </article>
-          </div>
+/* Letras gigantes: mede o desenho de cada palavra e a estica até as margens */
+const ctx=document.createElement('canvas').getContext('2d'),fonte='900 100px "Sofia Sans Extra Condensed","Arial Narrow",Impact,sans-serif';
+const mede=s=>{ctx.font=fonte;const m=ctx.measureText(s);return{l:m.actualBoundingBoxLeft,r:m.actualBoundingBoxRight,a:m.actualBoundingBoxAscent,d:m.actualBoundingBoxDescent,w:m.width}};
+const poe=(el,svg)=>{el.querySelector('svg')?.remove();el.insertAdjacentHTML('beforeend',svg)};
+function palavras(){
+  $$('[data-fit]').forEach(e=>{const s=e.dataset.fit,m=mede(s);poe(e,`<svg aria-hidden="true" viewBox="${-m.l} ${-m.a} ${m.l+m.r} ${m.a+m.d}"><text font-size="100">${s}</text></svg>`)});
+}
+let modo;
+function nome(){
+  modo=innerWidth<600;let y=0,h='';
+  (modo?['REN','ATO']:['RENATO']).forEach((s,k)=>{
+    const m=mede(s),z=1000/(m.l+m.r),alt=mede('E').a*z;y+=alt+(k?28:0);
+    [...s].forEach((c,i)=>h+=`<text x="${(m.l+mede(s.slice(0,i+1)).w-mede(c).w)*z}" y="${y}" font-size="${100*z}">${c}</text>`);
+  });
+  poe($('#nome'),`<svg aria-hidden="true" viewBox="0 0 1000 ${y}">${h}</svg>`);
+}
+function cabos(){
+  const W=cab.clientWidth,H=cab.clientHeight,o=cab.getBoundingClientRect().left,L=$$('#nome text'),n=12;
+  if(!L.length)return;
+  const r=$('.rack').getBoundingClientRect(),linha=bts[0].offsetTop===bts[n-1].offsetTop,g=W<600?7:12;
+  const de=k=>{if(modo)return r.left-o+r.width*(k+.7)/(n+.4);const t=L[k>>1],q=t.getBoundingClientRect();return q.left-o+q.width*pes[t.textContent][k%2]};
+  const ate=i=>{if(!linha)return r.left-o+r.width*(i+.8)/(n+.6);const q=bts[i].getBoundingClientRect();return q.left+q.width/2-o};
+  const d=i=>`M${de(saida[i])} ${modo?0:-14}V0C${de(saida[i])} ${H*.62} ${ate(i)} ${H*.38} ${ate(i)} ${H+2}`;
+  const um=(i,x)=>`<path d="${d(i)}" style="stroke:var(--noite)" stroke-width="${g+x+4}"/><path d="${d(i)}" style="stroke:${portas[i][1]}" stroke-width="${g+x}"/>`;
+  cab.style.overflow='visible';
+  cab.innerHTML=portas.map((_,i)=>i===sel?'':um(i,0)).join('')+um(sel,5)+`<path class="luz" d="${d(sel)}"/>`;
+  L.forEach((t,k)=>t.style.fill=k===saida[sel]>>1?portas[sel][1]:'');
+}
+bts.forEach((b,i)=>b.onclick=()=>{sel=i;bts.forEach((x,k)=>x.setAttribute('aria-pressed',k===i));$('#tec').textContent=portas[i][0];$('#onde').textContent=portas[i][2];cabos()});
+const tudo=()=>{palavras();nome();cabos()};
+tudo();
+const roTela=new ResizeObserver(()=>{if(modo!==innerWidth<600)nome();cabos()});roTela.observe(cab);
+document.fonts?.load(fonte.split(',')[0]).then(tudo,()=>{});
 
-          <dl class="extras">
-            <div>
-              <dt>Interesses na carreira</dt>
-              <dd>
-                Desenvolvimento web, HTML e CSS, internet das coisas, computação
-                em nuvem e redes de computadores.
-              </dd>
-            </div>
-            <div>
-              <dt>Fora do trabalho</dt>
-              <dd>
-                Ciclismo de estrada, vôlei de praia, natação, pesca e jogos de
-                tabuleiro.
-              </dd>
-            </div>
-            <div>
-              <dt>Inglês</dt>
-              <dd>
-                Nível A2: entendo textos simples e escrevo mensagens curtas.
-              </dd>
-            </div>
-          </dl>
-        </div>
-      </section>
+/* Projetos: clicar no título abre e fecha o bloco */
+$$('.pj h3 button').forEach(b=>b.onclick=()=>{const p=b.closest('.pj'),on=p.classList.toggle('on');b.setAttribute('aria-expanded',on);if(on)cresce(p)});
+/* Os números sobem até o valor final quando o bloco abre */
+function cresce(p){
+  if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+  const v=p.vez=(p.vez||0)+1,t0=performance.now(),e=$$('[data-n]',p);
+  const f=t=>{if(v!==p.vez)return;const k=Math.min(1,Math.max(0,t-t0)/1200);e.forEach(i=>i.textContent=Math.round(i.dataset.n*(1-(1-k)**4)));if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f);
+}
 
-      <section class="block block-center block-last" id="contato" aria-labelledby="contato-title">
-        <div class="wrap">
-          <header class="center-head">
-            <h2 class="section-title" id="contato-title">Contato</h2>
-            <p class="center-sub">
-              Para vagas e projetos, o WhatsApp é o caminho mais rápido.
-            </p>
-          </header>
+const jobs=[
+ ['Desenvolvedor Jr.','Fass Advogados','Sistemas, sites e soluções web','06/2026 a 11/2026, 5 meses','var(--b1)'],
+ ['Analista de Monitoramento','NV7 Telecom','Desempenho técnico e operacional','03/2026 a 06/2026, 3 meses','var(--b2)'],
+ ['Analista de Redes','NV7 Telecom','Segurança em redes e sistemas','Início em 02/2025, 1 ano e 3 meses','var(--x1)'],
+ ['Auxiliar Administrativo','Companhia do Branco','Gestão administrativo-financeira','02/2023 a 11/2023, 8 meses','var(--b3)'],
+ ['Professor voluntário','Juatuba','Comunicação, liderança e organização','02/2022 a 10/2022, 7 meses','var(--x2)']];
+$('#jobs').innerHTML=jobs.map(([c,o,q,d,k])=>`<li class="job" style="--k:${k}"><h3>${c}</h3><p><strong>${o}</strong>${q}<br>${d}</p></li>`).join('');
 
-          <div class="ctas">
-            <article class="cta cta-dark">
-              <h3>WhatsApp<br />(27) 99232-3455</h3>
-              <a
-                class="btn btn-light btn-lg"
-                href="https://wa.me/5527992323455"
-                target="_blank"
-                rel="noopener noreferrer"
-                >Abrir conversa</a
-              >
-              <p class="cta-foot">
-                Ou por e-mail:
-                <a href="mailto:renato.j.olveira@gmail.com">renato.j.olveira@gmail.com</a>
-                <button type="button" class="copy" data-copy-email>Copiar e-mail</button>
-              </p>
-            </article>
-            <article class="cta cta-blue">
-              <h3>Currículo<br />em PDF</h3>
-              <a class="btn btn-light btn-lg" href="renato_cv_atualizado.pdf" download
-                >Baixar currículo</a
-              >
-              <p class="cta-foot">
-                Código no
-                <a href="https://github.com/rrenatoj" target="_blank" rel="noopener noreferrer"
-                  >github.com/rrenatoj</a
-                >
-              </p>
-            </article>
-          </div>
-        </div>
-      </section>
-    </main>
+/* Cursos: nome curto, horas e nome completo (lido por leitores de tela) */
+const cursos=[
+ ['JavaScript',146,'JavaScript e TypeScript: front-end e back-end, Udemy'],['HTML e CSS',112,'Web Frontend: fundamentos de HTML, CSS e JS, Udemy'],['Python',100,'Python Impressionador, Hashtag'],['Django',79,'Django Web Framework e Django Rest Framework, Udemy'],['BI e SQL',58,'Business Intelligence, SQL Server, MySQL, Oracle, T-SQL e PL/SQL, Udemy'],['FastAPI',12,'FastAPI, SQLAlchemy, SQLModel, NGINX e PostgreSQL, Udemy'],['SQL',10,'Banco de Dados SQL do zero ao avançado, Udemy']];
+$('#cursos').innerHTML=cursos.map(([n,h,c])=>{const t=`<span>${n}</span><span>${h} h</span>`;return `<li class="ln" style="--p:${h/1.46}%"><span class="sr">${c}, ${h} horas</span><div aria-hidden="true">${t}</div><div class="esc" aria-hidden="true">${t}</div></li>`}).join('');
 
-    <footer class="footer">
-      <div class="wrap">
-        <nav class="footer-cols" aria-label="Rodapé">
-          <div>
-            <a href="#projetos">Projetos</a>
-            <a href="#trajetoria">Trajetória</a>
-          </div>
-          <div>
-            <a href="#formacao">Formação</a>
-            <a href="#perfil">Perfil</a>
-          </div>
-          <div>
-            <a href="https://github.com/rrenatoj" target="_blank" rel="noopener noreferrer">GitHub</a>
-            <a href="renato_cv_atualizado.pdf" download>Currículo</a>
-          </div>
-          <div>
-            <a href="https://wa.me/5527992323455" target="_blank" rel="noopener noreferrer">WhatsApp</a>
-            <a href="mailto:renato.j.olveira@gmail.com">E-mail</a>
-          </div>
-        </nav>
-        <div class="footer-bottom">
-          <span>© <span id="year">2026</span> Renato Oliveira de Jesus</span>
-          <span>São Geraldo, Serra, ES</span>
-        </div>
-      </div>
-    </footer>
+/* Cargos e canais: acendem com o mouse; no toque, acende o que está no meio da tela */
+const linhas=$$('.job,.canal');
+if(matchMedia('(hover:hover)').matches)linhas.forEach(j=>{j.onmouseenter=()=>j.classList.add('on');j.onmouseleave=()=>j.classList.remove('on')});
+else{const meio=new IntersectionObserver(es=>es.forEach(e=>e.target.classList.toggle('on',e.isIntersecting)),{rootMargin:'-50% 0px -49.9% 0px'});linhas.forEach(j=>meio.observe(j))}
 
-    <div class="toast" id="toast" role="status" aria-live="polite"></div>
-    <script src="js/main.js" defer></script>
-  </body>
+$('#pausa').onclick=e=>{e.currentTarget.textContent=$('#correr').classList.toggle('parado')?'Continuar faixa':'Pausar faixa'};
+
+/* Animações que tocam uma vez, quando a seção aparece */
+const toca=el=>{
+  if(el.matches('.ln')){el.style.removeProperty('--v');return}
+  const n=$('#ct'),t0=performance.now(),f=t=>{const k=Math.min(1,Math.max(0,t-t0)/1600);n.textContent=Math.round(517*(1-(1-k)**4));if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f);
+};
+const liga=()=>{
+  if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+  const viu=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){viu.unobserve(e.target);toca(e.target)}}),{threshold:.2});
+  $$('.ln').forEach(l=>l.style.setProperty('--v',0));
+  [...$$('.ln'),$('#formacao h2')].forEach(x=>viu.observe(x));
+};
+Promise.race([document.fonts?.load(fonte.split(',')[0]),new Promise(r=>setTimeout(r,2500))]).then(liga,liga);
+
+$('#copiar').onclick=async e=>{const b=e.currentTarget;
+  try{await navigator.clipboard.writeText($('#mail').textContent);b.textContent='E-mail copiado'}
+  catch{getSelection().selectAllChildren($('#mail'));b.textContent='Selecionado: copie com Ctrl+C'}
+  setTimeout(()=>b.textContent='Copiar e-mail',2500)};
+}
+</script>
+</body>
 </html>
